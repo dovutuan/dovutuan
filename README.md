@@ -1,98 +1,60 @@
-# 👋 Hello, I'm [Do Vu Tuan]
+# Hi, I'm Do Vu Tuan
 
-[![GitHub followers](https://img.shields.io/github/followers/dovutuan?style=social)](https://github.com/dovutuan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/yourprofile)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2)](https://twitter.com/yourhandle)
-[![Website](https://img.shields.io/badge/Website-Visit-green)](https://yourwebsite.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.bytetcore.pro.vn-16a34a?style=for-the-badge)](https://portfolio.bytetcore.pro.vn)
+[![GitHub](https://img.shields.io/badge/GitHub-dovutuan-181717?style=for-the-badge&logo=github)](https://github.com/dovutuan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dovutuan-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dovutuan)
+[![Email](https://img.shields.io/badge/Email-tuando.0598%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tuando.0598@gmail.com)
 
-## 🚀 About Me
+Software Engineer based in Hanoi, Vietnam, focused on Backend systems, Frontend architecture, and Cloud/DevOps. I build scalable web platforms, enterprise systems, booking/payment products, developer tools, and AWS infrastructure for clients in Japan, Korea, and Vietnam.
 
-I'm a **Software Engineer** with extensive experience building full-stack applications across Backend, Frontend, and DevOps domains.  
-🔭 I’m currently working on scalable web platforms, cloud infrastructure automation, and enterprise-grade systems.  
-🌱 I’m currently learning advanced cloud architecture patterns and optimizing CI/CD workflows.  
-💬 Ask me about **Laravel, NodeJS, VueJS, Angular, AWS, DevOps automation, and distributed systems**.  
-📫 How to reach me: **tuando.0598@gmail.com**  
-⚡ Fun fact: I’ve completed **14+ projects** and have **7+ years of experience** working with a wide variety of technologies including Docker, Terraform, PostgreSQL, and more. :contentReference[oaicite:1]{index=1}
+## Core Strengths
 
----
+- **Backend:** Laravel, PHP, Node.js, ExpressJS, REST APIs, queue jobs, WebSocket, payment integrations, third-party integrations.
+- **Frontend:** Vue.js, Nuxt.js, Angular, React, Next.js, TypeScript, Tailwind CSS, SPA/SSG applications.
+- **Cloud & DevOps:** AWS, Docker, Terraform, Terragrunt, GitHub Actions, CodePipeline, ECS, Amplify, CloudWatch.
+- **Data:** MySQL, MariaDB, PostgreSQL, SQL Server, MongoDB, Redis, TimescaleDB, PostGIS.
+- **Apps & Tools:** Tauri, Rust, ElectronJS, Ionic, Chrome Extension, Office Add-in, FFmpeg.
 
-## 🛠 Skills
+## Tech Stack
 
-**Backend:** Laravel (6 yrs), NodeJS (3 yrs)  
-**Frontend:** VueJS (5 yrs), Angular (3 yrs), NuxtJS (3 yrs), NextJS (1 yr)  
-**Databases:** MySQL, MariaDB, PostgreSQL, SQL Server, MongoDB  
-**DevOps / Infrastructure:** Docker, AWS, Terraform, Terragrunt  
-**Mobile / Hybrid Apps:** ElectronJS + Ionic  
-**Additional Tools:** CI/CD pipelines, cloud deployments, scalable systems :contentReference[oaicite:2]{index=2}
+### Languages
 
----
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### 👨‍💻 Programming Languages
+### Frameworks & Libraries
 
-![JavaScript](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/go-79d4fd?style=for-the-badge&logo=go&logoColor=white)
-![Php](https://img.shields.io/badge/php-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Terraform](https://img.shields.io/badge/terraform-5f3add?style=for-the-badge&logo=terraform&logoColor=white)
-![Terragrunt](https://img.shields.io/badge/terragrunt-1f8af8?style=for-the-badge&logo=terragrunt&logoColor=white)
-
-### 🚀 Frameworks & Libraries
-
-![Laravel](https://img.shields.io/badge/laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![Nuxt.js](https://img.shields.io/badge/nuxt.js-4FC08D?style=for-the-badge&logo=nuxt&logoColor=white)
-![Angular](https://img.shields.io/badge/angular-be002f?style=for-the-badge&logo=angular&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-BE002F?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Gin Gonic](https://img.shields.io/badge/gin-gonic-008ece?style=for-the-badge&logo=gin-gonic&logoColor=white)
-![Ionic](https://img.shields.io/badge/ionic-377cf7?style=for-the-badge&logo=ionic&logoColor=white)
-![Electron.js](https://img.shields.io/badge/electron-9de5f3?style=for-the-badge&logo=electron&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### 🛢️ Databases
+### Cloud, DevOps & Data
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MariaDB](https://img.shields.io/badge/mariadb-c06d57?style=for-the-badge&logo=mariadb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=PostgreSQL&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-7f8795?style=for-the-badge&logo=postgis&logoColor=white)
-![TimescaleDB](https://img.shields.io/badge/TimescaleDB-f5ff80?style=for-the-badge&logo=timescale&logoColor=black)
-![Firebase](https://img.shields.io/badge/firebase-dd2c00?style=for-the-badge&logo=firebase&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-da332e?style=for-the-badge&logo=Redis&logoColor=white)
-
-### ☁️ Cloud & DevOps
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Terragrunt](https://img.shields.io/badge/Terragrunt-5F43E9?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
----
+## Contact
 
-## 📈 GitHub Stats
-
-<div align="center" style="display: flex; flex-direction: column; gap: 16px;">
-
-<div>
-  <img height="230" src="https://streak-stats.demolab.com?user=dovutuan&cache_seconds=1440&theme=dark&hide_border=true&border_radius=10&card_width=500&card_height=200" alt="GitHub Streak" />
-  <img height="230" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dovutuan&theme=dark&hide_border=true&border_radius=10&layout=compact&langs_count=10&card_width=300" alt="Top Languages" />
-</div>
-
-<div>
-  <img height="350" src="https://github-readme-stats.vercel.app/api?username=dovutuan&cache_seconds=1440&border_radius=10&theme=dark&show_icons=true&hide_border=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage" alt="GitHub Stats" />
-</div>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-![trophy](https://github-profile-trophy.vercel.app/?username=dovutuan&border_radius=10&theme=onedark&hide_border=true&margin-w=15&margin-h=15)
-
----
-
-## 📫 Let's Connect!
-
-- [Portfolio Website](https://portfolio.th.pro.vn)
-- Email: **tuando.0598@gmail.com**
-
----
-
-⭐️ From [Do Vu Tuan](https://github.com/dovutuan)
+- Portfolio: [portfolio.bytetcore.pro.vn](https://portfolio.bytetcore.pro.vn)
+- GitHub: [github.com/dovutuan](https://github.com/dovutuan)
+- LinkedIn: [linkedin.com/in/dovutuan](https://www.linkedin.com/in/dovutuan)
+- Email: [tuando.0598@gmail.com](mailto:tuando.0598@gmail.com)
+- Location: Hanoi, Vietnam
