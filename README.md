@@ -1,6 +1,6 @@
 # Hi, I'm Do Vu Tuan
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.bytetcore.pro.vn-16a34a?style=for-the-badge)](https://portfolio.bytetcore.pro.vn)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.bytetcore.com-16a34a?style=for-the-badge)](https://portfolio.bytetcore.com)
 [![GitHub](https://img.shields.io/badge/GitHub-dovutuan-181717?style=for-the-badge&logo=github)](https://github.com/dovutuan)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dovutuan-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dovutuan)
 [![Email](https://img.shields.io/badge/Email-tuando.0598%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tuando.0598@gmail.com)
@@ -53,7 +53,7 @@ Software Engineer based in Hanoi, Vietnam, focused on Backend systems, Frontend 
 
 ## Contact
 
-- Portfolio: [portfolio.bytetcore.pro.vn](https://portfolio.bytetcore.pro.vn)
+- Portfolio: [portfolio.bytetcore.com](https://portfolio.bytetcore.com)
 - GitHub: [github.com/dovutuan](https://github.com/dovutuan)
 - LinkedIn: [linkedin.com/in/dovutuan](https://www.linkedin.com/in/dovutuan)
 - Email: [tuando.0598@gmail.com](mailto:tuando.0598@gmail.com)
